@@ -2,6 +2,13 @@
 
 The PBX of the GSM bench: the Asterisk configuration templates, taken out of `operator`
 (`configs/`) on 2026-12-06 (earlier history: `HISTORY-operator.txt`).
+## Command
+
+    pbx            # renders the templates and starts Asterisk and osmo-sip-connector (after osmocom)
+    pbx stop | status
+
+Optional step of the bench: `osmocom  interface  dspcon  qosmocon  mobile  [grgsm] [pbx] [configs]`.
+The start is done by the launcher of the operator repository (its modules asterisk, sip-connector).
 
 | file | what |
 |---|---|
