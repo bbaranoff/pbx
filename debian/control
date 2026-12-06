@@ -1,0 +1,16 @@
+Source: osmo-banc-pbx
+Section: comm
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/pbx
+Rules-Requires-Root: no
+
+Package: osmo-banc-pbx
+Architecture: all
+Depends: ${misc:Depends}
+Recommends: asterisk
+Description: PBX of the GSM bench: the Asterisk configuration templates
+ pjsip, dialplan, RTP, modules, AMI account, chan_dongle and chan_mobile templates.
+ Rendered into /etc/asterisk by osmo-banc-operator (generate_configs.sh).
